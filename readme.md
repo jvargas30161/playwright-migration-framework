@@ -4,6 +4,28 @@ Proyecto desarrollado con Playwright y TypeScript para validar la migración de 
 
 ---
 
+## Setup inicial
+
+Este proyecto fue inicializado con:
+
+- Node.js
+- Playwright
+- TypeScript
+- Git
+
+## Instalación
+
+```bash
+npm install
+npx playwright install
+```
+
+## Ejecución de tests
+
+```bash
+npx playwright test
+```
+
 ## Objetivo
 
 Este proyecto simula un escenario real de migración tecnológica.
@@ -21,6 +43,22 @@ El objetivo consiste en verificar que la nueva aplicación mantiene el mismo com
 - GitHub
 
 ---
+
+## Arquitectura del proyecto
+
+El framework está diseñado siguiendo el principio de separación de responsabilidades.
+
+### Configuración
+
+Toda la configuración se centraliza en la carpeta `config/`.
+
+Esto incluye:
+
+- URLs de los entornos.
+- Usuarios de prueba.
+- Variables de entorno.
+- Configuración del navegador.
+
 
 ## Estado del proyecto
 
