@@ -1,4 +1,4 @@
-# Migration QA Automation Framework
+# Migration Automation Framework
 
 Proyecto desarrollado con Playwright y TypeScript para validar la migración de una aplicación web Legacy hacia una versión moderna.
 
