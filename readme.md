@@ -13,7 +13,7 @@ Este proyecto fue inicializado con:
 - TypeScript
 - Git
 
-## Instalación
+## Instalación....
 
 ```bash
 npm install
